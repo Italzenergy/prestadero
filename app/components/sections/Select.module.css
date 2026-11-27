@@ -1,0 +1,14 @@
+/* components/sections/Select.module.css */
+.app {
+  width: 100%;
+}
+
+.section {
+  padding: 80px 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}

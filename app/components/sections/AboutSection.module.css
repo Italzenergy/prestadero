@@ -1,0 +1,149 @@
+/* components/sections/AboutSection.module.css */
+.aboutSection {
+  background: linear-gradient(90deg, #000000, #353535);
+  padding: 5rem 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.aboutContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  position: relative;
+  z-index: 2;
+}
+
+.aboutContent {
+  flex: 1;
+  max-width: 600px;
+}
+
+.aboutTitle {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #fae41e;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.aboutSubtitle {
+  font-size: 1.4rem;
+  color: #5a5c5d;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.aboutNote {
+  font-size: 0.9rem;
+  color: #d8d8d8;
+  margin-bottom: 2.5rem;
+  font-style: italic;
+}
+
+.aboutButtons {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.aboutButton {
+  padding: 0.9rem 2.2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 30px;
+  border: 2px solid #555658;
+  background: transparent;
+  color: #fae41e;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.aboutButton.primary {
+  background: #fae41e;
+  color: rgb(0, 0, 0);
+  box-shadow: 0 4px 14px rgba(255, 255, 255, 0.356);
+}
+
+.aboutButton:hover {
+  background: #fae41e;
+  color: rgb(0, 0, 0);
+  transform: translateY(-3px);
+}
+
+.aboutButton.primary:hover {
+  background: #fae41e;
+  box-shadow: 0 4px 14px rgba(255, 255, 255, 0.356);
+}
+
+.aboutImage {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .aboutContainer {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .aboutContent {
+    max-width: 100%;
+  }
+  
+  .aboutButtons {
+    justify-content: center;
+  }
+  
+  .aboutImage {
+    max-width: 80%;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .aboutTitle {
+    font-size: 2.2rem;
+  }
+  
+  .aboutSubtitle {
+    font-size: 1.2rem;
+  }
+  
+  .aboutButtons {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .aboutButton {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .aboutSection {
+    padding: 3rem 1rem;
+  }
+  
+  .aboutTitle {
+    font-size: 1.8rem;
+  }
+  
+  .aboutSubtitle {
+    font-size: 1rem;
+  }
+}

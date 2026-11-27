@@ -1,0 +1,270 @@
+/* (auth)/login/Login.module.css */
+
+.container {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  width: 100%;
+  max-width: 1080px;
+  min-height: 620px;
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+/* ---------- Boton volver ---------- */
+
+.backButton {
+  position: absolute;
+  top: 20px;
+  left: 24px;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #171717;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.backButton:hover {
+  background: #ffffff;
+  transform: translateX(-3px);
+}
+
+/* ---------- Panel izquierdo ---------- */
+
+.left {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 100%;
+  overflow: hidden;
+  background: #ffd100;
+}
+
+.leftImage {
+  object-fit: cover;
+  object-position: center;
+}
+
+.overlay {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 48px 40px;
+  color: #ffffff;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.25) 45%,
+    rgba(0, 0, 0, 0.82) 100%
+  );
+}
+
+.overlay h2 {
+  margin: 0 0 8px;
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.overlay p {
+  margin: 0;
+  font-size: 1rem;
+  color: #ffd100;
+  font-weight: 600;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 28px;
+  line-height: 1;
+}
+
+.logoMain {
+  font-size: 1.75rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  color: #ffffff;
+}
+
+.logoSub {
+  margin-top: 4px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.42em;
+  color: #ffd100;
+}
+
+/* ---------- Panel derecho ---------- */
+
+.right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 56px 48px;
+  background: #ffffff;
+}
+
+.card {
+  width: 100%;
+  max-width: 380px;
+}
+
+.card h2 {
+  margin: 0 0 28px;
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #171717;
+}
+
+.card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.card label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #3f3f46;
+}
+
+.card input[type="email"],
+.card input[type="password"] {
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 13px 14px;
+  border: 1px solid #d4d4d8;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  color: #171717;
+  background: #fafafa;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.card input[type="email"]:focus,
+.card input[type="password"]:focus {
+  outline: none;
+  border-color: #171717;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(255, 211, 0, 0.35);
+}
+
+.checkbox {
+  margin: 2px 0 20px;
+  font-weight: 500 !important;
+  color: #52525b !important;
+  cursor: pointer;
+}
+
+.checkbox input {
+  width: 16px;
+  height: 16px;
+  accent-color: #171717;
+  cursor: pointer;
+}
+
+.error {
+  margin: -6px 0 18px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.card button[type="submit"] {
+  width: 100%;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #171717;
+  color: #ffffff;
+  font-size: 0.98rem;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease, opacity 0.2s ease;
+}
+
+.card button[type="submit"]:hover:not(:disabled) {
+  background: #ffd100;
+  color: #171717;
+  transform: translateY(-1px);
+}
+
+.card button[type="submit"]:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.register {
+  margin: 24px 0 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #52525b;
+}
+
+.register a {
+  color: #171717;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 900px) {
+  .container {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    min-height: 0;
+  }
+
+  .left {
+    min-height: 220px;
+  }
+
+  .overlay {
+    padding: 28px 24px;
+  }
+
+  .overlay h2 {
+    font-size: 1.35rem;
+  }
+
+  .logo {
+    margin-bottom: 14px;
+  }
+
+  .logoMain {
+    font-size: 1.35rem;
+  }
+
+  .right {
+    padding: 36px 24px 44px;
+  }
+
+  .backButton {
+    top: 14px;
+    left: 14px;
+    padding: 8px 13px;
+  }
+}

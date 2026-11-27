@@ -1,0 +1,368 @@
+/* components/SolicitaCredito.module.css */
+
+/* Contenedor general del formulario de crédito */
+.formularioCreditoContainer {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 3rem;
+  padding: 120px 2rem 4rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(150deg, #ffcc00, #ffcc00);
+  min-height: 100vh;
+  box-sizing: border-box;
+  flex-wrap: wrap;
+}
+
+/* Formulario de solicitud de crédito */
+.formularioSolicitaCredito {
+  flex: 1;
+  min-width: 300px;
+  max-width: 450px;
+  background-color: #000000;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  border: 2px solid #333;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.formularioSolicitaCredito h2 {
+  margin: 0 0 0.5rem 0;
+  color: #ffcc00;
+  font-size: 1.8rem;
+  text-align: center;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.formularioSolicitaCredito label {
+  color: #ffcc00;
+  font-weight: 600;
+  font-size: 0.95rem;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.selectInput,
+.textInput {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 2px solid #333;
+  border-radius: 10px;
+  font-size: 1rem;
+  background-color: #ffcc00;
+  color: #000;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.selectInput:focus,
+.textInput:focus {
+  outline: none;
+  border-color: #fff;
+  box-shadow: 0 0 0 3px rgba(255, 204, 0, 0.3);
+}
+
+.selectInput option {
+  background-color: #000;
+  color: #ffcc00;
+  padding: 0.5rem;
+}
+
+/* Botón de enviar */
+.btnEnviarCredito {
+  margin-top: 1rem;
+  background-color: #ffcc00;
+  color: rgb(0, 0, 0);
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  width: 100%;
+}
+
+.btnEnviarCredito:hover {
+  background-color: #ffea00;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btnEnviarCredito:active {
+  transform: translateY(-1px);
+}
+
+/* Simulador */
+.simulador {
+  flex: 1;
+  min-width: 300px;
+  max-width: 450px;
+  background: #000000;
+  padding: 2.5rem;
+  border-radius: 16px;
+  border: 2px solid #333;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.simulador h2 {
+  margin: 0;
+  color: #ffcc00;
+  font-size: 1.8rem;
+  text-align: center;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.simulador label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  font-weight: 600;
+  color: #ffcc00;
+  font-size: 1rem;
+}
+
+.montoDisplay {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #fff;
+  background: #333;
+  padding: 0.3rem 0.8rem;
+  border-radius: 6px;
+  display: inline-block;
+  margin-left: 0.5rem;
+}
+
+.rangeInput {
+  width: 100%;
+  height: 8px;
+  border-radius: 4px;
+  background: #333;
+  outline: none;
+  margin: 0.5rem 0;
+}
+
+.rangeInput::-webkit-slider-thumb {
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ffcc00;
+  cursor: pointer;
+  border: 2px solid #000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.rangeInput::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ffcc00;
+  cursor: pointer;
+  border: 2px solid #000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.rangeLabels {
+  display: flex;
+  justify-content: space-between;
+  color: #ffcc00;
+  font-size: 0.9rem;
+  margin-top: 0.25rem;
+}
+
+/* Botones de cuotas */
+.selectorCuotas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.btnCuota {
+  background: #ffcc00;
+  color: black;
+  border: none;
+  padding: 0.75rem 0.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.btnCuota.activa,
+.btnCuota:hover {
+  background-color: #fff;
+  color: #000;
+  transform: translateY(-2px);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Resumen de pago */
+.resumenPago {
+  background: rgba(255, 204, 0, 0.1);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #333;
+  margin-top: 1rem;
+}
+
+.resumenItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #333;
+}
+
+.resumenItem:last-child {
+  border-bottom: none;
+}
+
+.resumenItem span {
+  color: #ffcc00;
+  font-size: 1rem;
+}
+
+.resumenItem strong {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+/* Info del simulador en el formulario */
+.simuladorInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 204, 0, 0.1);
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  margin: 0.5rem 0;
+}
+
+.simuladorInfo span {
+  color: #ffcc00;
+  font-weight: 600;
+}
+
+.simuladorInfo strong {
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+/* Leyenda */
+.leyenda {
+  color: #aaa;
+  font-size: 0.85rem;
+  text-align: center;
+  margin-top: 1rem;
+  line-height: 1.4;
+}
+
+.leyenda a {
+  color: #ffcc00;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.leyenda a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .formularioCreditoContainer {
+    padding: 100px 1.5rem 3rem;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .formularioCreditoContainer {
+    flex-direction: column;
+    align-items: center;
+    padding: 90px 1rem 2rem;
+  }
+  
+  .formularioSolicitaCredito,
+  .simulador {
+    max-width: 100%;
+    width: 100%;
+  }
+  
+  .selectorCuotas {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .formularioSolicitaCredito,
+  .simulador {
+    padding: 1.5rem;
+  }
+  
+  .formularioSolicitaCredito h2,
+  .simulador h2 {
+    font-size: 1.5rem;
+  }
+  
+  .selectorCuotas {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .btnCuota {
+    padding: 0.6rem 0.5rem;
+    font-size: 0.85rem;
+  }
+  
+  .resumenItem strong {
+    font-size: 1rem;
+  }
+}
+/* Mensajes de estado del formulario */
+.alertaExito,
+.alertaError {
+  margin: 0 0 18px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.alertaExito {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #15803d;
+}
+
+.alertaError {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+}
+
+.btnEnviarCredito:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}

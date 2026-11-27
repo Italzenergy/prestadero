@@ -1,0 +1,10 @@
+# Normalizar fin de linea a LF en el repositorio (Windows / macOS / Linux)
+* text=auto eol=lf
+
+# Archivos binarios
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.ico binary
+*.woff binary
+*.woff2 binary

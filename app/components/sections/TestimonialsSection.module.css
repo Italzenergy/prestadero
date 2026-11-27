@@ -1,0 +1,207 @@
+/* components/sections/TestimonialsSection.module.css */
+.testimoniosSection {
+  background: linear-gradient(135deg, #ffcc00, #eeff00);
+  padding: 80px 20px;
+  color: #000000;
+  position: relative;
+  overflow: hidden;
+}
+
+.sectionHeader {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 50px;
+  position: relative;
+  z-index: 2;
+}
+
+.sectionHeader h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #292929;
+  font-weight: 700;
+  position: relative;
+}
+
+.sectionHeader h1::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 4px;
+  background: #1e1e1e;
+  border-radius: 2px;
+}
+
+.sectionHeader p {
+  font-size: 1.2rem;
+  color: #232323;
+  margin-top: 25px;
+  font-weight: 300;
+}
+
+.testimoniosGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.testimonioCard {
+  background: rgb(30, 30, 30);
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgb(255, 242, 0);
+}
+
+.testimonioCard:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.clienteInfo {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.clienteIniciales {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #fff300, #ffd700);
+  color: #000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-right: 15px;
+}
+
+.clienteDetails h3 {
+  font-size: 1.4rem;
+  margin-bottom: 5px;
+  color: #fff300;
+}
+
+.estrellas {
+  color: #ffd700;
+  font-size: 1.1rem;
+}
+
+.testimonioText {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #eee;
+  font-style: italic;
+  position: relative;
+  padding-left: 25px;
+}
+
+.testimonioText::before {
+  content: '"';
+  position: absolute;
+  left: 0;
+  top: -15px;
+  font-size: 4rem;
+  color: rgba(255, 243, 0, 0.2);
+  font-family: Georgia, serif;
+}
+
+.statsContainer {
+  max-width: 1000px;
+  margin: 60px auto 0;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  background: rgb(28, 28, 28);
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.statItem {
+  text-align: center;
+  padding: 15px;
+  min-width: 200px;
+}
+
+.statNumber {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #fff300;
+  margin-bottom: 10px;
+}
+
+.statLabel {
+  font-size: 1.1rem;
+  color: #ddd;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Responsive para Testimonios */
+@media (max-width: 768px) {
+  .sectionHeader h1 {
+    font-size: 2rem;
+  }
+  
+  .sectionHeader p {
+    font-size: 1rem;
+  }
+  
+  .testimoniosGrid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .statsContainer {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .statItem {
+    min-width: 150px;
+    padding: 10px;
+  }
+  
+  .statNumber {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .testimoniosSection {
+    padding: 50px 15px;
+  }
+  
+  .sectionHeader h1 {
+    font-size: 1.7rem;
+  }
+  
+  .clienteInfo {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .clienteIniciales {
+    margin-right: 0;
+    margin-bottom: 15px;
+  }
+  
+  .testimonioText {
+    padding-left: 15px;
+    font-size: 1rem;
+  }
+}

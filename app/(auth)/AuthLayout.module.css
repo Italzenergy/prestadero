@@ -1,0 +1,8 @@
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0b0b0b 0%, #232323 60%, #3a3a3a 100%);
+  padding: 24px;
+}

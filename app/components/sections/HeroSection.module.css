@@ -1,0 +1,136 @@
+/* components/sections/HeroSection.module.css */
+.hero {
+  position: relative;
+  height: 100vh;
+  background-image: url("/BackInicio.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  image-rendering: auto;
+  z-index: 1; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  flex-direction: column;
+  text-align: center;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: inherit;
+  background-size: inherit;
+  background-position: inherit;
+  background-repeat: inherit;
+  filter: blur(4px);
+  z-index: -1;
+}
+
+.content {
+  position: relative;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px 30px;
+  border-radius: 12px;
+  background-color: rgba(0, 0, 0, 0.2);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  color: #222;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  z-index: 2;
+}
+
+.content::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  z-index: -1;
+}
+
+.title {
+  font-weight: 700;
+  font-size: 2.8rem;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #ffe600;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 2s ease-out forwards;
+}
+
+.description {
+  font-size: 1.1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  margin-bottom: 40px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 2s 0.5s ease-out forwards;
+}
+
+.btnConocenos {
+  padding: 12px 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  background-color: #ffe70d;
+  color: #000;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+}
+
+.btnConocenos:hover {
+  background-color: #ffca00;
+  transform: scale(1.05);
+}
+
+.btnConocenos:focus {
+  outline: none;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .title {
+    font-size: 2.2rem;
+  }
+  
+  .description {
+    font-size: 1rem;
+  }
+  
+  .btnConocenos {
+    padding: 10px 25px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 1.8rem;
+  }
+  
+  .content {
+    padding: 15px 20px;
+  }
+  
+  .btnConocenos {
+    width: 100%;
+  }
+}

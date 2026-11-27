@@ -1,0 +1,137 @@
+/* components/sections/CreditSection.module.css */
+.creditSection {
+  background: linear-gradient(135deg, #111, #111);
+  color: #fae41e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px;
+}
+
+.creditContent {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  max-width: 1000px;
+}
+
+.creditLeft {
+  flex: 1;
+  text-align: center;
+  min-width: 250px;
+}
+
+.image {
+  width: 300px;
+  height: 180px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  margin-bottom: 1rem;
+  object-fit: cover;
+}
+
+.creditEtiqueta {
+  border: 2px solid white;
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  font-weight: bold;
+  margin-top: 1rem;
+  font-size: 1.1rem;
+}
+
+.creditEtiqueta strong {
+  color: #ffffff;
+}
+
+.creditRight {
+  flex: 2;
+  min-width: 300px;
+  text-align: left;
+}
+
+.creditRight h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  color: #fae41e;
+}
+
+.creditRight p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  color: #ddd;
+}
+
+.creditButton {
+  display: inline-block;
+  background-color: #fae41e;
+  color: #111;
+  border: none;
+  padding: 0.9rem 2rem;
+  font-weight: bold;
+  font-size: 1.1rem;
+  border-radius: 25px;
+  margin-top: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  text-align: center;
+}
+
+.creditButton:hover {
+  background-color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(255, 243, 0, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .creditSection {
+    padding: 60px 20px;
+  }
+  
+  .creditContent {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+  
+  .creditRight {
+    text-align: center;
+  }
+  
+  .creditRight h2 {
+    font-size: 1.8rem;
+  }
+  
+  .creditRight p {
+    font-size: 1rem;
+  }
+  
+  .creditButton {
+    padding: 0.8rem 1.8rem;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .creditSection {
+    padding: 40px 15px;
+  }
+  
+  .image {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .creditRight h2 {
+    font-size: 1.6rem;
+  }
+  
+  .creditEtiqueta {
+    font-size: 1rem;
+    padding: 0.4rem 0.8rem;
+  }
+}
